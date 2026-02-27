@@ -1,0 +1,7 @@
+bertopic
+sentence-transformers
+pandas
+openpyxl
+plotly
+scikit-learn
+reportlab
