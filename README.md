@@ -1,4 +1,9 @@
 # Administrative Language in R&D Policy
+## Positioning
+
+This repository is part of my research agenda on the language of R&D policy and innovation governance.
+
+It examines whether administrative vocabulary in R&D project descriptions reflects policy-administration proximity, signalling pressure, or displacement of technical content.
 ### KEIT × CORDIS × STIP Comparative Analysis
 
 This repository contains code and reports from an exploratory analysis of administrative language density in R&D project titles and objectives across Korean and EU datasets.
